@@ -5,6 +5,7 @@ import { PRACTICOS } from "../data/practicos";
 import { INTEGRADOS } from "../data/integrados";
 import { MATERIALES } from "../data/materiales";
 import { PDF_EXPERTO } from "../data/pdfexperto";
+import { MANUAL } from "../data/manual";
 import { CASOS } from "../data/casos";
 import { CIRCULARES } from "../data/circulares";
 import { MODULOS } from "../data/modulos";
@@ -14,7 +15,7 @@ const LETRAS = ["A", "B", "C", "D"];
 
 // Todas las preguntas juntas, mezcladas con una semilla fija: el orden es estable
 // (no cambia al recargar ni al cambiar de idioma) pero no sigue la fuente original.
-const TODAS_PREGUNTAS = [...PRACTICOS, ...INTEGRADOS, ...MATERIALES, ...PDF_EXPERTO];
+const TODAS_PREGUNTAS = [...PRACTICOS, ...INTEGRADOS, ...MATERIALES, ...PDF_EXPERTO, ...MANUAL];
 const ORDEN_PREGUNTAS = (() => {
   const idx = TODAS_PREGUNTAS.map((_, i) => i);
   let semilla = 20260401;
